@@ -1,0 +1,11 @@
+[Unit]
+Description=Enable internal speakers on Acer TravelMate P614 (Realtek ALC295 1025:141D)
+After=sound.target
+Wants=sound.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python3 -I /usr/local/lib/alc295-speaker-fix/alc295-speaker-fix.py 60
+
+[Install]
+WantedBy=sound.target

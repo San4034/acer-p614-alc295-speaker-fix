@@ -1,0 +1,4 @@
+#!/bin/sh
+# systemd-sleep hook: re-apply the ALC295 speaker setup after resume (harmless if still applied).
+[ "$1" = "post" ] && /usr/bin/python3 -I /usr/local/lib/alc295-speaker-fix/alc295-speaker-fix.py 15 >/dev/null 2>&1
+exit 0
