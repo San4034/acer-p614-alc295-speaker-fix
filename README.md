@@ -100,8 +100,8 @@ doesn't depend on the sound server (PipeWire, PulseAudio or plain ALSA).
 ## Installation
 
 ```bash
-git clone https://github.com/<your-account>/<this-repo>.git
-cd <this-repo>
+git clone https://github.com/San4034/acer-p614-alc295-speaker-fix.git
+cd acer-p614-alc295-speaker-fix
 sudo ./install.sh
 ```
 
